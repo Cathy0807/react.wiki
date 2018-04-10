@@ -1,1 +1,2 @@
 server文件下少了一个views的文件
+Perry: 你好， 我在运行server文件夹下的npm run start启动服务器的时候报错了，我应该怎么添加views文件呢？
